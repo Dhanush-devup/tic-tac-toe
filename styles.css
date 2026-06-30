@@ -1,0 +1,136 @@
+div{
+    /* border: 2px solid red; */
+    margin: 0;
+}
+body{
+    height: 100vh;
+    display: grid;
+    grid-template-rows: 10% 1fr 7%;
+    margin: 0;
+}
+body {
+  font-family: "Exo 2", system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+h2 , p{
+    color: #eef0f2;
+}
+img{
+    height: 90%;
+    object-fit: contain;
+    margin-left: 40px;
+}
+.header{
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.main{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    background-color: #3d77c1;
+}
+.display{
+    display: grid;
+    grid-template-columns: repeat(3,150px);
+    grid-template-rows: 130px;
+    
+    gap: 8px;
+}
+.display div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    background-color: #65bdff;
+    gap: 3px;
+}
+h2 , p {
+    margin: 0;
+}
+.board{
+    display: grid;
+    grid-template-rows: repeat(3,150px);
+    grid-template-columns: repeat(3,150px);
+    gap: 8px;
+}
+.tiles{
+    border-radius: 10px;
+    background-color: #8fc8f3;
+    border: none;
+    transition: transform 0.3s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.tiles:hover, button:hover {
+    transform: scale(1.05);
+    background-color: #6cb6e8 ;
+}
+
+.header , .footer {
+    background-color: #224d84;
+    border: none;
+}
+
+svg{
+    height: 100px;
+    width: 100px;
+    fill: #eef0f2;
+}
+/* .restart{
+    height: 90px;
+    width: 90px;
+} */
+button{
+       height: 70px;
+    width: 120px; 
+    border-radius: 30px;
+    font-size: 1.5rem;
+    background-color: #65bdff;
+    border: 0;
+    font-family: "Exo 2", system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-weight: bold;
+    color:#eef0f2 ;
+}
+
+.footer{ 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#git_hub{
+    height: 55px;
+    margin-right: -20px;
+    /* width: 100%; */
+}
+
+.display div p,#chance{
+    font-size: 1.7rem; 
+    font-weight: bold;
+}
+
+.footer a {
+    color:#eef0f2 ;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer a:hover {
+    color: #4f8cff;
+}
+
+.footer a:focus {
+    outline: 2px solid #4f8cff;
+    outline-offset: 2px;
+}
